@@ -52,8 +52,6 @@ A full-stack web app that gives students, organizers and admins one searchable h
 ---
 
 ## More
-
-- [Full WIL portfolio and Agile artefacts](./WIL-PORTFOLIO.md): mock interview, UML diagram, user stories, backlogs, logbook and reflections
 - [My CV](./CV.pdf)
 
 ---
